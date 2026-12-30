@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmo",
+  "version": "1.0.0",
+  "name": "Cosmo Cosmetics",
+  "environment": "client",
+  "entrypoints": { "client": ["de.cosmo.Cosmo"] },
+  "mixins": ["cosmo.mixins.json"],
+  "depends": { "minecraft": ">=26.4 <26.5", "fabricloader": ">=0.20.0", "fabric-api": "*" }
+}

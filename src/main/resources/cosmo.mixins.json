@@ -1,0 +1,1 @@
+{ "required": true, "package": "de.cosmo.mixin", "compatibilityLevel": "JAVA_25", "client": ["NameMixin"] }
